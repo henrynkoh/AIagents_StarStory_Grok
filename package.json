@@ -1,0 +1,10 @@
+{
+  "name": "source-desk",
+  "private": true,
+  "type": "module",
+  "description": "In-house AI browser for oh henry's AI-agent success-story series. No API key. Does not publish.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node js/selfcheck.js"
+  }
+}
